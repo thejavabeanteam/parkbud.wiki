@@ -14,7 +14,7 @@ To install the dependencies automatically, run the `sync` script with the follow
 # Step Three - Create the Local PostgreSQL Database
 In order to access ParkBud, we'll need some dummy data, like a test account. We'll also need a place to store the dummy data. All we need to do is create a local SQL databse to store the dummy data. We'll use PostgreSQL to create a local database. Then, the next step will handle the rest.
 
-Be sure to [install PostgreSQL for your laptop's OS](https://wiki.postgresql.org/wiki/Detailed_installation_guides). Then, run the following command in the terminal: `createdb parkbud`. 
+Be sure to [install PostgreSQL for your laptop's OS](https://wiki.postgresql.org/wiki/Detailed_installation_guides). Then, run the following command in the terminal: `createdb parkbud-dev`. 
 Now the local database is ready to go!
 
 # Step Four - Run The App Locally
