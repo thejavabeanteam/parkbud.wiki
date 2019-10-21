@@ -12,4 +12,10 @@ Since we have two `package.json` files, we'd have to run `npm install` twice. To
 To install the dependencies automatically, run the `sync` script with the following command: `npm run sync`.
 
 # Step Three - Run The App Locally
-Now that the dependencies for both the client and server have been installed, we can run ParkBud locally! To do so, go ahead and use this command: `npm run dev`. This will run the backend and frontend code at the same time and open up your local copy of ParkBud at `localhost:3000`.
+Now that the dependencies for both the client and server have been installed, we can run ParkBud locally! To do so, go ahead and use this command: `npm run dev`. This will create a dummy user and add it to the database, and then run the backend and frontend code at the same time. Then, it'll open up your local copy of ParkBud at `localhost:3000`.
+
+You can log in with the following credentials:
+```
+Email: bbronco@cpp.edu 
+Password: billy
+```
