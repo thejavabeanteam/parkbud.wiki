@@ -1,0 +1,1 @@
+![The Java Bean Team Logo](https://github.com/cs480-projects/cs480-projects.github.io/blob/master/teams-fall2019/TheJavaBeanTeam/lmao.png)
